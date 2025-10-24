@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WHY US? - PATRICK BNS</title>
+<link rel="icon" type="image/jpg" href="logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader"><div class="spinner"></div></div>
+<audio id="clickSound" src="sound effect.mp3" preload="auto"></audio>
+
+<header class="header">
+<a href="index.html" class="logo-tagline-group"><img src="logo.jpg" alt="logo" class="logo"><div class="header-title-group"><span class="header-title">PATRICK BNS</span><span class="tagline">ALWAYS BE LEGIT</span></div></a>
+<nav class="navbar"><a href="about.html" class="nav-link">About</a>
+<a href="product.html" class="nav-link">Pet Haven</a>
+<a href="why-us.html" class="nav-link">Why Us?</a>
+<a href="testimonials.html" class="nav-link">Testimonials</a>
+<a href="contact.html" class="nav-link">Hit Up</a>
+</nav>
+<div class="hamburger-menu"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+</header>
+
+<main class="main-content">
+<video autoplay muted loop class="background-video"><source src="bg why.mp4" type="video/mp4"></video>
+<div class="page-container">
+<h1 class="page-title" data-stagger-index="1">Best for Deals</h1>
+<div class="why-us-grid">
+<div class="why-us-card" data-stagger-index="2">
+<h3>Friendly Trades</h3>
+<p>Swapping pets easy, fun, and safe — so every trade feels like a new friendship!</p>
+</div>
+<div class="why-us-card" data-stagger-index="3">
+<h3>Easy Selling</h3>
+<p>Quickly find loving new homes for your pets with simple, hassle-free sales.</p>
+</div>
+<div class="why-us-card" data-stagger-index="4">
+<h3>Wide Selection</h3>
+<p>From common cuties to rare legends, find the perfect pet or buyer anytime you want.</p>
+</div>
+<div class="why-us-card" data-stagger-index="5">
+<h3>Safe & Secure</h3>
+<p>Your pets and trades are protected every step of the way, giving you peace of mind.</p>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<p>DEVELOPED BY LYZA & DAISY 2025 ALL RIGHTS RESERVED</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

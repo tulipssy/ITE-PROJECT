@@ -1,0 +1,140 @@
+const preloader = document.getElementById('preloader');
+window.addEventListener('load', () => {
+if (preloader) {
+preloader.classList.add('loaded');
+}
+});
+
+const clickSound = document.getElementById('clickSound');
+const clickableElements = document.querySelectorAll('a, .cta-button, .nav-link, .product-card, .carousel-button, .carousel-dot');
+clickableElements.forEach(elem => {
+elem.addEventListener('click', () => {
+if (clickSound) {
+clickSound.currentTime = 0;
+clickSound.play();
+}
+});
+});
+
+const header = document.querySelector('.header');
+if (header) {
+window.addEventListener('scroll', () => {
+if (window.scrollY > 50) {
+header.classList.add('scrolled');
+} else {
+header.classList.remove('scrolled');
+}
+});
+}
+
+const hamburger = document.querySelector('.hamburger-menu');
+const navbar = document.querySelector('.navbar');
+if (hamburger && navbar) {
+hamburger.addEventListener('click', () => {
+hamburger.classList.toggle('active');
+navbar.classList.toggle('active');
+});
+}
+
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('in-view');
+observer.unobserve(entry.target);
+}
+});
+}, { threshold: 0.1 });
+document.querySelectorAll('[data-stagger-index]').forEach(el => observer.observe(el));
+
+const productCards = document.querySelectorAll('.product-card');
+const modalOverlay = document.querySelector('.modal-overlay');
+if (modalOverlay) {
+const modalClose = modalOverlay.querySelector('.modal-close');
+const modalImage = modalOverlay.querySelector('#modal-product-image');
+const modalTitle = modalOverlay.querySelector('#modal-product-title');
+const modalDescription = modalOverlay.querySelector('#modal-product-description');
+
+productCards.forEach(card => {
+card.addEventListener('click', () => {
+
+modalImage.src = card.querySelector('img').src;
+modalTitle.textContent = card.querySelector('h3').textContent;
+modalDescription.textContent = card.dataset.description;
+
+modalOverlay.classList.add('active');
+});
+});
+
+const closeModal = () => modalOverlay.classList.remove('active');
+modalClose.addEventListener('click', closeModal);
+modalOverlay.addEventListener('click', (e) => {
+if (e.target === modalOverlay) {
+closeModal();
+}
+});
+}
+
+const track = document.querySelector('.carousel-track');
+if (track) {
+const slides = Array.from(track.children);
+const nextButton = document.querySelector('.carousel-button--right');
+const prevButton = document.querySelector('.carousel-button--left');
+const dotsNav = document.querySelector('.carousel-dots');
+const dots = Array.from(dotsNav.children);
+
+const moveToSlide = (currentSlide, targetSlide) => {
+track.style.transform = 'translateX(-' + targetSlide.style.left + ')';
+currentSlide.classList.remove('current-slide');
+targetSlide.classList.add('current-slide');
+};
+
+const updateDots = (currentDot, targetDot) => {
+currentDot.classList.remove('current-slide');
+targetDot.classList.add('current-slide');
+};
+
+const slideWidth = slides[0].getBoundingClientRect().width;
+slides.forEach((slide, index) => {
+slide.style.left = slideWidth * index + 'px';
+});
+
+prevButton.addEventListener('click', e => {
+const currentSlide = track.querySelector('.current-slide');
+const prevSlide = currentSlide.previousElementSibling;
+const currentDot = dotsNav.querySelector('.current-slide');
+const prevDot = currentDot.previousElementSibling;
+
+if (prevSlide) {
+moveToSlide(currentSlide, prevSlide);
+updateDots(currentDot, prevDot);
+}
+});
+
+nextButton.addEventListener('click', e => {
+const currentSlide = track.querySelector('.current-slide');
+const nextSlide = currentSlide.nextElementSibling;
+const currentDot = dotsNav.querySelector('.current-slide');
+const nextDot = currentDot.nextElementSibling;
+
+if(nextSlide) {
+moveToSlide(currentSlide, nextSlide);
+updateDots(currentDot, nextDot);
+}
+});
+
+dotsNav.addEventListener('click', e => {
+const targetDot = e.target.closest('button');
+if (!targetDot) return;
+
+const currentSlide = track.querySelector('.current-slide');
+const currentDot = dotsNav.querySelector('.current-slide');
+const targetIndex = dots.findIndex(dot => dot === targetDot);
+const targetSlide = slides[targetIndex];
+
+moveToSlide(currentSlide, targetSlide);
+updateDots(currentDot, targetDot);
+});
+
+slides[0].classList.add('current-slide');
+dots[0].classList.add('current-slide');
+}

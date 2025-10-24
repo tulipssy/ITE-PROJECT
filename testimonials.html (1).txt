@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TESTIMONIALS - PATRICK BNS</title>
+<link rel="icon" type="image/jpg" href="logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader"><div class="spinner"></div></div>
+<audio id="clickSound" src="sound effect.mp3" preload="auto"></audio>
+
+<header class="header">
+<a href="index.html" class="logo-tagline-group"><img src="logo.jpg" alt="logo" class="logo"><div class="header-title-group"><span class="header-title">PATRICK BNS</span><span class="tagline">ALWAYS BE LEGIT</span></div></a>
+<nav class="navbar">
+<a href="about.html" class="nav-link">About</a>
+<a href="product.html" class="nav-link">Pet Haven</a>
+<a href="why-us.html" class="nav-link">Why Us?</a>
+<a href="testimonials.html" class="nav-link">Testimonials</a>
+<a href="contact.html" class="nav-link">Hit Up</a></nav>
+<div class="hamburger-menu"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+</header>
+
+<main class="main-content">
+
+<div class="page-container">
+<h1 class="page-title" data-stagger-index="1">Words from beloved costumers</h1>
+
+<div class="testimonial-carousel" data-stagger-index="2">
+<div class="carousel-viewport">
+<div class="carousel-track">
+
+<div class="carousel-slide">
+<div class="testimonial-grid-container">
+<div class="testimonial-image-container"><img src="t1.jpg" alt="ngoc"><h4>Lan</h4><p>Roblox Player</p></div>
+<div class="testimonial-content-container"><p>"100% legit seller!"</p></div>
+</div>
+</div>
+
+<div class="carousel-slide">
+<div class="testimonial-grid-container">
+<div class="testimonial-image-container"><img src="t2.jpg" alt="david"><h4>David</h4><p>Trader and Roblox Player</p></div>
+<div class="testimonial-content-container"><p>"Handsome seller! Legit midman."</p></div>
+</div>
+</div>
+
+<div class="carousel-slide">
+<div class="testimonial-grid-container">
+<div class="testimonial-image-container"><img src="t3.jpg" alt="Jeri"><h4>Jericho</h4><p>Trader</p></div>
+<div class="testimonial-content-container"><p>"Super legit, super smooth!"</p></div>
+</div>
+</div>
+
+<div class="carousel-slide">
+<div class="testimonial-grid-container">
+<div class="testimonial-image-container"><img src="t4.jpg" alt="Aly"><h4>Allyson</h4><p>Soft Gamer</p></div>
+<div class="testimonial-content-container"><p>"Legit, thanks a lot!"</p></div>
+</div>
+</div>
+
+</div>
+
+<div class="carousel-nav">
+<button class="carousel-button carousel-button--left">Back</button>
+<div class="carousel-dots">
+<button class="carousel-dot"></button>
+<button class="carousel-dot"></button>
+<button class="carousel-dot"></button>
+<button class="carousel-dot"></button>
+</div>
+<button class="carousel-button carousel-button--right">Next</button>
+</div>
+</div>
+
+</div>
+</main>
+
+<footer class="footer">
+<p>DEVELOPED BY LYZA & DAISY 2025 ALL RIGHTS RESERVED</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

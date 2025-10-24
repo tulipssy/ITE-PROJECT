@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PET HAVEN - PATRICK BNS</title>
+<link rel="icon" type="image/jpg" href="logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader"><div class="spinner"></div></div>
+<audio id="clickSound" src="sound effect.mp3" preload="auto"></audio>
+
+<header class="header">
+<a href="index.html" class="logo-tagline-group"><img src="logo.jpg" alt="logo" class="logo"><div class="header-title-group"><span class="header-title">PATRICK BNS</span><span class="tagline">ALWAYS BE LEGIT</span></div></a>
+<nav class="navbar">
+<a href="about.html" class="nav-link">About</a>
+<a href="product.html" class="nav-link">Pet Haven</a>
+<a href="why-us.html" class="nav-link">Why Us?</a>
+<a href="testimonials.html" class="nav-link">Testimonials</a>
+<a href="contact.html" class="nav-link">Hit Up</a>
+</nav>
+<div class="hamburger-menu"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+</header>
+
+<main class="main-content">
+<video autoplay muted loop class="background-video"><source src="bg for haven.mp4" type="video/mp4"></video>
+
+<div class="page-container">
+<h1 class="page-title" data-stagger-index="1"> Explore a delightful collection of pets</h1>
+<div class="product-grid">
+
+<div class="product-card" data-stagger-index="2" data-description="Players had a 10% chance of obtaining the Albino Monkey from a Premium Monkey Box.">
+<img src="albino monkey.jpg" alt="monkey">
+<h3>Albino Monkey</h3>
+<p>Is a limited legendary pet in Adopt Me! and was released as part of the Monkey Fairground Event.</p>
+</div>
+<div class="product-card" data-stagger-index="3" data-description="an aquatic creature with a cylindrical body, feathery external gills, short legs, and a long tail.">
+<img src="axolotl.jpg" alt="ax">
+<h3>Axolotl</h3>
+<p>Is a limited legendary pet in Adopt Me! that was released on August 26, 2021.</p>
+</div>
+<div class="product-card" data-stagger-index="4" data-description="As it is now unavailable, it can only be obtained by trading and buying.">
+<img src="lion.jpg" alt="lion">
+<h3>Lion</h3>
+<p>A limited ultra-rare pet in Adopt Me! that was released on July 5, 2019, along with the Safari Egg.</p>
+</div>
+<div class="product-card" data-stagger-index="5" data-description="It is currently about equal in value to the Chocolate Chip Bat Dragon.">
+<img src="kangaroo.jpg" alt="jpg">
+<h3>Kangaroo</h3>
+<p>A Legendary Pet from Aussie Egg. It is currently worth a little more than the Gold Snowboard.</p>
+</div>
+<div class="product-card" data-stagger-index="6" data-description="309 users currently have Lavender Dragon as their Dream Pet.">
+<img src="lavender dragon.jpg" alt="jpg">
+<h3>Lavender Dragon</h3>
+<p>A Legendary Pet from DJ Gamepass Compensation.</p>
+</div>
+<div class="product-card" data-stagger-index="6" data-description="3807 users currently have Turtle as their Dream Pet.">
+<img src="turtle.jpg" alt="jpg">
+<h3>Turtle</h3>
+<p>The Turtle is a Legendary Pet from Aussie Egg. It is currently worth a little more than the Monkey King.</p>
+</div>
+<div class="product-card" data-stagger-index="6" data-description="The Unicorn is widely considered to be a Preppy pet. These types of pets are usually very cute and have a cool aesthetic.">
+<img src="nfr unircorn.jpg" alt="jpg">
+<h3>Neon Unicorn</h3>
+<p>A Legendary Pet from Retired Egg.</p>
+</div>
+<div class="product-card" data-stagger-index="6" data-description="170 users currently have Alley Cat as their Dream Pet.">
+<img src="alley cat.jpg" alt="jpg">
+<h3>Alley Cat</h3>
+<p>The Alley Cat is an Ultra-Rare Pet from Urban Egg</p>
+</div> <div class="product-card" data-stagger-index="6" data-description="The Cow is widely considered to be a Preppy pet. Many players simply like the way that these pets look and often also enjoy dressing them up with preppy petwear.">
+<img src="cow.jpg" alt="jpg">
+<h3>Cow</h3>
+<p>The Cow is a Rare Pet from Farm Egg. It is currently worth a little more than the Golden Leaf.</p>
+</div> <div class="product-card" data-stagger-index="6" data-description="10335 users currently have Frost Dragon as their Dream Pet.">
+<img src="frost dragon.jpg" alt="jpg">
+<h3>Frost Dragon</h3>
+<p>The Frost Dragon is a Legendary Pet from Christmas 2019.</p>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<p>DEVELOPED BY LYZA & DAISY 2025 ALL RIGHTS RESERVED</p>
+</footer>
+
+<div class="modal-overlay">
+<div class="modal-content">
+<span class="modal-close">&times;</span>
+<div class="modal-body">
+<img src="" alt="Product Image" id="modal-product-image">
+<h3 id="modal-product-title"></h3>
+<p id="modal-product-description"></p>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABOUT US - PATRICK BNS</title>
+<link rel="icon" type="image/jpg" href="logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader"><div class="spinner"></div></div>
+<audio id="clickSound" src="sound effect.mp3" preload="auto"></audio>
+
+<header class="header">
+<a href="index.html" class="logo-tagline-group"><img src="logo.jpg" alt="logo" class="logo"><div class="header-title-group"><span class="header-title">PATRICK BNS</span><span class="tagline">ALWAYS BE LEGIT</span></div></a>
+<nav class="navbar">
+<a href="about.html" class="nav-link">About</a>
+<a href="product.html" class="nav-link">Pet Haven</a>
+<a href="why-us.html" class="nav-link">Why Us?</a>
+<a href="testimonials.html" class="nav-link">Testimonials</a>
+<a href="contact.html" class="nav-link">Hit Up</a>
+</nav>
+<div class="hamburger-menu"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+</header>
+
+<main class="main-content">
+<video autoplay muted loop class="background-video"><source src="bg about.mp4" type="video/mp4"></video>
+
+<div class="page-container">
+<h1 class="page-title" data-stagger-index="1">Journey Through Us</h1>
+<div class="about-grid">
+<div class="about-card" data-stagger-index="2">
+<h3>Our Goal</h3>
+<p> To provide a fun and trustworthy space where players can trade and adopt pets with ease. We believe every pet deserves a loving home, and every player should enjoy a safe, fair, and friendly experience while building lasting friendships in the Adopt Me community.</p>
+</div>
+<div class="about-card" data-stagger-index="3">
+<h3>Pathway</h3>
+<p>To create a magical world where every paw finds a friend, every tail wags with joy, and every player's heart grows a little bigger with love and adventure.</p>
+</div>
+<div class="about-card" data-stagger-index="4">
+<h3>Passing bonds</h3>
+<p>In Adopt Me!, you can trade and sell all kinds of adorable pets with friends and players around the world. It's a fun way to swap your favorite furry pals and find new ones to love. Every trade is a little adventure full of surprises and smiles!</p>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<p>DEVELOPED BY LYZA & DAISY 2025 ALL RIGHTS RESERVED</p>
+</footer>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

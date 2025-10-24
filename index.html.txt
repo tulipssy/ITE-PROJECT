@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PATRICK BNS</title>
+<link rel="icon" type="image/jpg" href="logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader"><div class="spinner"></div></div>
+<audio id="clickSound" src="sound effect.mp3" preload="auto"></audio>
+
+<header class="header">
+<a href="index.html" class="logo-tagline-group">
+<img src="logo.jpg" alt="logo" class="logo">
+<div class="header-title-group">
+<span class="header-title">PATRICK BNS</span>
+<span class="tagline">ALWAYS BE LEGIT</span>
+</div>
+</a>
+<nav class="navbar">
+<a href="about.html" class="nav-link">About</a>
+<a href="product.html" class="nav-link">Pet Haven</a>
+<a href="why-us.html" class="nav-link">Why Us?</a>
+<a href="testimonials.html" class="nav-link">Testimonials</a>
+<a href="contact.html" class="nav-link">Hit Up</a>
+</nav>
+<div class="hamburger-menu"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+</header>
+
+<main class="main-content">
+<video autoplay muted loop class="background-video">
+<source src="video bg.mp4" type="video/mp4">
+
+</video>
+<div class="hero-container">
+<div class="hero-text">
+<h1 class="main-title" data-stagger-index="1">TRADING LIVES, SHAPING FUTURES</h1>
+<p class="main-subtitle" data-stagger-index="2">EVERY SALE LEAVES A MARK</p>
+</div>
+<div class="hero-button" data-stagger-index="3">
+<a href="product.html" class="cta-button">PET HAVEN</a>
+</div>
+</div>
+</main>
+
+<footer class="footer">
+<p>DEVELOPED BY LYZA & DAISY 2025 ALL RIGHTS RESERVED</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
